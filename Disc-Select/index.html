@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Disc Caddy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <h1>Disc Caddy</h1>
+
+    <div class="card">
+
+        <label>Distance (ft)</label>
+        <input type="number" id="distance" placeholder="Enter distance">
+
+        <label>Shot Shape</label>
+        <select id="curve">
+            <option value="sharp-left">Sharp Left</option>
+            <option value="gradual-left">Gradual Left</option>
+            <option value="straight">Straight</option>
+            <option value="gradual-right">Gradual Right</option>
+            <option value="sharp-right">Sharp Right</option>
+        </select>
+
+        <button class="primary" onclick="getRecommendation()">Find My Disc</button>
+
+    </div>
+
+    <div id="results" class="results"></div>
+
+    <a href="discs.html">
+        <button class="secondary">View All Discs</button>
+    </a>
+
+</div>
+
+<script src="discs.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

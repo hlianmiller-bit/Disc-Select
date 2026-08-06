@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All Discs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+<h1>All Discs</h1>
+
+<button onclick="toggleAll()">Toggle Forehand / Backhand</button>
+
+<div id="disc-container"></div>
+
+<a href="index.html">
+    <button class="secondary">Back</button>
+</a>
+
+</div>
+
+<script src="discs.js"></script>
+
+<script>
+
+let showingForehand = true;
+
+const container = document.getElementById("disc-container");
+
+discs.forEach(disc => {
+
+    let card = document.createElement("div");
+    card.className = "result-card";
+
+    card.innerHTML = `
+        <img src="images/${disc.name}_Forehand.jpeg" class="disc-img">
+        <h3>${disc.name}</h3>
+        <p>${disc.speed} / ${disc.turn} / ${disc.fade}</p>
+    `;
+
+    container.appendChild(card);
+});
+
+function toggleAll() {
+
+    let images = document.querySelectorAll(".disc-img");
+
+    images.forEach(img => {
+        img.src = showingForehand
+            ? img.src.replace("Forehand", "Backhand")
+            : img.src.replace("Backhand", "Forehand");
+    });
+
+    showingForehand = !showingForehand;
+}
+
+</script>
+
+</body>
+</html>

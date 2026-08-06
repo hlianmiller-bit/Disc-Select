@@ -1,0 +1,21 @@
+const discs = [
+    { name: "Astronaut", speed: 12, turn: -4, fade: 1 },
+    { name: "Atom", speed: 3, turn: 0, fade: 1 },
+    { name: "Crave", speed: 6, turn: -2, fade: 1 },
+    { name: "DD2", speed: 13, turn: -2, fade: 2 },
+    { name: "Detour", speed: 5, turn: -2, fade: 1 },
+    { name: "Emperor", speed: 12, turn: -1, fade: 2 },
+    { name: "Hades", speed: 12, turn: -3, fade: 2 },
+    { name: "Harp", speed: 4, turn: 0, fade: 3 },
+    { name: "Judge", speed: 2, turn: 0, fade: 1 },
+    { name: "Magician", speed: 6, turn: -2, fade: 1 },
+    { name: "Nuke", speed: 13, turn: -1, fade: 3 },
+    { name: "Roadrunner", speed: 9, turn: -4, fade: 1 },
+    { name: "Roc3", speed: 5, turn: 0, fade: 3 },
+    { name: "Rockstar", speed: 8, turn: -2, fade: 1 },
+    { name: "Scorch", speed: 11, turn: -2, fade: 2 },
+    { name: "Shryke", speed: 13, turn: -2, fade: 2 },
+    { name: "Sidewinder", speed: 9, turn: -3, fade: 1 },
+    { name: "Truth", speed: 5, turn: -1, fade: 1 },
+    { name: "Vanilla", speed: 11, turn: -2, fade: 1 }
+];
